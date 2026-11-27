@@ -1,6 +1,8 @@
 node_modules/
 deploy.zip
+.deploy/
 .netlify/
+tools/secrets.json
 .DS_Store
 Thumbs.db
 *.log
